@@ -64,7 +64,7 @@ If the student is not present in the record, the compiler would display that the
 ![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/889ec608-948e-498a-a023-5b7b1c9bd867)
 
 ### Course Details
-
+***
 This function is responsible for displaying all the Details of the Courses and is accessed by pressing 3 in the main menu. First, all the courses would be displayed on the screen of the compiler. Then, the user has to enter a code of a course and all the students enrolled in that course would be displayed. If the user enters a wrong code, the compiler would print that the user entered a wrong 
 code. 
 
@@ -78,6 +78,7 @@ The name of the course and the credit hours are also mentioned. <br>
 The code is able to find and calculate the Maximum Marks, Minimum Marks and the Average of the students in that particular course. 
 
 ### Course Details by Point limit
+***
 This function is accessed by the main menu by pressing 4 from the main menu. This function is responsible for finding all the students in the record above the passing marks (Point Limit) in that course. The point limit has to be taken as an input by the user. 
 
 All of the students who had scored above the passing limit, would be displayed on the screen and the minimum, the maximum and the average would also be calculated accordingly. 
@@ -85,7 +86,7 @@ All of the students who had scored above the passing limit, would be displayed o
 ![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/34f94d51-676b-44fa-bb97-399f517e860b)
 
 ### Transcript
-
+***
 This function is accessed by the main menu by pressing 5 from the main menu. This function is responsible for displaying all the records of a student in different courses. The user has to input the roll number in the same format of “BSCSXXXX” to search the student and get the results of the student in all the enrolled courses. 
 
 #### Contents
