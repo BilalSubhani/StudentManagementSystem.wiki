@@ -4,6 +4,16 @@
 
 A University Academics System will be used to manage the students enrolled in the specific courses. The code must be able to perform the given tasks as been included in the guide for the program to make. This program will perform several tasks such as giving the students details enrolled in the university, their enrollment and marks in the courses and there scores as well. The Transcript of students can also be generated through this code. These all tasks had to be done on the compiler and had to be displayed on the compiler screen and have to get or update the data from external files.
 
+## UML 
+
+![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/ed382c7b-e3c2-4cba-a5ca-4738ce3a08b7)
+
+## Guide
+
+![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/d0ce6337-70c8-4f36-b4b7-ac61a0243324)
+
+***
+
 ## Features
 
 ### Password
@@ -105,11 +115,3 @@ This function is accessed by the main menu by pressing 5 from the main menu. Thi
 All of the details would be printed on the compiler screen
 
 ![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/c853ae12-1af7-41fe-addc-4f72b5d33cdc)
-
-## Guide
-
-![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/d0ce6337-70c8-4f36-b4b7-ac61a0243324)
-
-## UML 
-
-![image](https://github.com/BilalSubhani/StudentManagementSystem/assets/139504369/ed382c7b-e3c2-4cba-a5ca-4738ce3a08b7)
