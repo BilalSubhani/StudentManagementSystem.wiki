@@ -36,10 +36,10 @@ This function is accessed by entering 1 from the main menu and then all the deta
 #### Contents:
 
 • Roll Number. <br>
-`  Roll Number is in the following format: “BSCS00000”.` <br>
+ `Roll Number is in the following format: “BSCS00000”.` <br>
 • Student Name. <br>
 • Date of Birth. <br>
-` The format for Date of Birth is: dd / mm / yyyy.` <br>
+ `The format for Date of Birth is: dd / mm / yyyy.` <br>
 • Father Name. <br>
 • Address. <br>
 • Phone Number. <br> 
@@ -48,7 +48,7 @@ This function is accessed by entering 1 from the main menu and then all the deta
 • Batch Number. <br>
  `The format of Batch Number (B) is: “00”. `<br>
 • Graduation Year (Expected years are included). <br> 
- ` The format of Graduation year is: “00”. Whereas the graduation year also includes the expected year for those students as well who will pass in an expected year.` <br>
+ `The format of Graduation year is: “00”. Whereas the graduation year also includes the expected year for those students as well who will pass in an expected year.` <br>
 • Registration Number.<br> 
  `The format of the Registration number is: “BSCSXXXXX”.`
 
